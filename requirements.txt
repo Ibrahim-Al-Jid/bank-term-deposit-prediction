@@ -1,0 +1,14 @@
+# Core data stack
+pandas==2.3.3
+numpy==2.2.6
+scikit-learn==1.7.2
+imbalanced-learn==0.14.2
+
+# Plots
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# Notebook
+jupyterlab>=4.0
+nbconvert>=7.0
+ipykernel>=6.0
